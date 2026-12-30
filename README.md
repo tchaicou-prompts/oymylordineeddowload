@@ -30,6 +30,11 @@ I'm a **vibecoder from Brazil** 🇧🇷 and my entire tech stack is one sentenc
 
 </div>
 
+## 🚀 Projects (Claude wrote them, I take the credit)
+
+- 🎬 [story-video-kit](https://github.com/oymylordineeddowload/story-video-kit): vertical videos made with code
+- 🌲 [3d-story-film](https://github.com/oymylordineeddowload/3d-story-film): Three.js film engine, araucaria trees included
+
 ## ⚡ My workflow
 
 ```text
