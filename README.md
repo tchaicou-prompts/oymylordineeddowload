@@ -2,20 +2,21 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:009C3B,50:FFDF00,100:002776&height=180&section=header&text=Vibecoder%20from%20Brazil&fontSize=42&fontColor=ffffff&fontAlignY=35" width="100%" alt="Vibecoder from Brazil"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=00C853&center=true&vCenter=true&width=600&lines=I+turn+ideas+into+shipped+things;Prompt+%E2%86%92+build+%E2%86%92+test+%E2%86%92+ship;Powered+by+AI+and+coffee" alt="Typing animation"/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=00C853&center=true&vCenter=true&width=600&lines=I+don't+code.+I+tell+Claude+to+code.;Opus+5.6%2C+medium+effort.+Like+me.;Code+review%3F+Never+heard+of+her.;It+works.+Don't+ask+me+how." alt="Typing animation"/>
 
 </div>
 
 ## 👋 Hey there!
 
-I'm a **vibecoder from Brazil** 🇧🇷. I describe what I want, build it side by side with AI, test it, and keep iterating until it feels right.
+I'm a **vibecoder from Brazil** 🇧🇷 and my entire tech stack is one sentence: **"Claude, do it."**
 
-- 🤖 Building with **Claude Code** and AI agents
-- 🎬 Into **video made with code**, motion graphics and creative web
-- 🎵 Music and code, same energy: find the rhythm and ship
-- 🌱 Always learning by building
+- 🤖 **Opus 5.6, medium effort.** Claude's effort, not mine. Mine is lower.
+- 🙏 I don't review code. I trust. It's a spiritual practice.
+- 🐛 Found a bug? Great, I'll tell Claude.
+- 🧠 Can I explain my own code? No. Can Claude? Probably.
+- 🏆 Senior Prompt Sender with years of pressing Enter
 
-## 🧰 Toolbox
+## 🧰 Stuff Claude uses while I watch
 
 <div align="center">
 
@@ -32,7 +33,7 @@ I'm a **vibecoder from Brazil** 🇧🇷. I describe what I want, build it side 
 ## ⚡ My workflow
 
 ```text
-💡 idea  →  💬 prompt  →  🛠️ build  →  👀 check  →  🚀 ship  →  🔁 repeat
+💡 idea  →  💬 "Claude, do it"  →  🏖️ wait  →  🚀 ship  →  🙏 pray
 ```
 
 <div align="center">
